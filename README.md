@@ -2,27 +2,28 @@
 
 Language technology and developer tooling. Most projects sit where Portuguese, Korean and software meet.
 
-### Language tools
+## Language tools
 - [`silabificacao`](https://github.com/jjunho/silabificacao) — Portuguese syllabification: Haskell API + Elm UI
-- [`my_dictionary`](https://github.com/jjunho/my_dictionary) — linguistic dictionary, Elm frontend and Haskell backend
 - [`numerais`](https://github.com/jjunho/numerais) — integers to Portuguese numerals (BR and EU)
 - [`viet_dict`](https://github.com/jjunho/viet_dict) — Chữ Nôm dictionary search
-- [`questoes-elm`](https://github.com/jjunho/questoes-elm) — exercise types for language teaching
-- [`trad`](https://github.com/jjunho/trad) — Korean → Portuguese translation workflow
+- [`lunar_year`](https://github.com/jjunho/lunar_year) — sexagenary cycle and lunar year names in Chinese, Japanese, Korean, Vietnamese and English
 
-### Ternary computing
-- [`CPU3`](https://github.com/jjunho/CPU3) — balanced ternary CPU with assembler and debugger
-- [`Z80T`](https://github.com/jjunho/Z80T) — balanced ternary extension of the Z80
-- [`x`](https://github.com/jjunho/x) — TBX, a ternary binary exchange format in Rust
-
-### Editors and agent tooling
+## Editors and tooling
 - [`hwp_vscode`](https://github.com/jjunho/hwp_vscode) — HWP/HWPX viewer for VS Code
 - [`count-words`](https://github.com/jjunho/count-words) — live word and character counts in the status bar
+- [`HsJupyter`](https://github.com/jjunho/HsJupyter) — Jupyter kernel for Haskell with a persistent GHC runtime
 - [`dsh-chatgpt-oauth`](https://github.com/jjunho/dsh-chatgpt-oauth) — ChatGPT OAuth (PKCE) for DeepSeek Harness
-- [`pocketelm`](https://github.com/jjunho/pocketelm) — Elm/Acadia backend workbench
+- [`project_scaffolding`](https://github.com/jjunho/project_scaffolding) — governed Python project scaffold for AI-first development
+- [`pandoc-lyx`](https://github.com/jjunho/pandoc-lyx) — single-file Pandoc custom Lua writer for LyX 2.5
 
-### Systems
-- [`visual-studio-code-autoupdate`](https://github.com/jjunho/visual-studio-code-autoupdate) — VS Code updater for Arch Linux
+## Linux systems and hardware
+- [`sony-ult-gui`](https://github.com/jjunho/sony-ult-gui) — Sony ULT WEAR headphones GUI for Linux
+- [`lenovo_ideapad_hardware_linux`](https://github.com/jjunho/lenovo_ideapad_hardware_linux) — hardware controls and reverse engineering for the IdeaPad Slim 3 on Linux
 - [`960qgk-acpi-fan-fix`](https://github.com/jjunho/960qgk-acpi-fan-fix) — ACPI fix for Galaxy Book 960QGK fan control
+- [`visual-studio-code-autoupdate`](https://github.com/jjunho/visual-studio-code-autoupdate) — VS Code updater for Arch Linux
+- [`antigravity-autoupdate`](https://github.com/jjunho/antigravity-autoupdate) — Google Antigravity Desktop updater for Arch/AUR
 
-Main languages: Haskell, Elm, TypeScript, Python, Rust.
+## Libraries
+- [`lsd`](https://github.com/jjunho/lsd) — Haskell library for pre-decimal British £sd currency
+
+Main languages: Haskell, Elm, TypeScript, JavaScript, Python, Lua, Shell.
