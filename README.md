@@ -19,7 +19,7 @@ Language technology and developer tooling. Most projects sit where Portuguese, K
 ## Linux systems and hardware
 - [`sony-ult-gui`](https://github.com/jjunho/sony-ult-gui) — Sony ULT WEAR headphones GUI for Linux
 - [`lenovo_ideapad_hardware_linux`](https://github.com/jjunho/lenovo_ideapad_hardware_linux) — hardware controls and reverse engineering for the IdeaPad Slim 3 on Linux
-- [`960qgk-acpi-fan-fix`](https://github.com/jjunho/960qgk-acpi-fan-fix) — ACPI fix for Galaxy Book 960QGK fan control
+- [`samsung-960qgk-linux`](https://github.com/jjunho/samsung-960qgk-linux) — Linux control app, DTT thermal governor and ACPI fan/IETM fix for the Samsung Galaxy Book4 Pro 360 (NT960QGK)
 - [`visual-studio-code-autoupdate`](https://github.com/jjunho/visual-studio-code-autoupdate) — VS Code updater for Arch Linux
 - [`antigravity-autoupdate`](https://github.com/jjunho/antigravity-autoupdate) — Google Antigravity Desktop updater for Arch/AUR
 
