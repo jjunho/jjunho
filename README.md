@@ -40,4 +40,5 @@ engineering**.
 </details>
 
 **Languages:** Haskell, Elm, Rust, TypeScript, Python, Lua, Shell
+
 **Site:** [jjunho.org](https://www.jjunho.org)
